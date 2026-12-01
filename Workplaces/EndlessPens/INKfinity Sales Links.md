@@ -63,5 +63,23 @@
 - @the_inkwitch INKfinity Huron Shores Ink (50ml): [Referral #34901826](https://admin.shopify.com/store/endlesspens/apps/affliate-by-secomapp/admin/referrals/order-detail/34901826/5)
 - @mattdeford INKfinity Medicine Hat Winter Teal (30ml): [Referral #34901836](https://admin.shopify.com/store/endlesspens/apps/affliate-by-secomapp/admin/referrals/order-detail/34901836/5)
 
+### November 2026
+-  @Aliasstationaryadventures INKfinity Aurora Mindfulness Ink (30ml): [Referral #35899477](https://admin.shopify.com/store/endlesspens/apps/affliate-by-secomapp/admin/referrals/order-detail/35899477/5)
+-  @catcollageclub INKfinity Cuddle Break Ink (30ml): [Referral #35899504](https://admin.shopify.com/store/endlesspens/apps/affliate-by-secomapp/admin/referrals/order-detail/35899504)
+-  julia here. INKfinity Loveletter Ink Bottle (50ml): [Referral #35899511](https://admin.shopify.com/store/endlesspens/apps/affliate-by-secomapp/admin/referrals/order-detail/35899511)
+-  @gabbitries INKfinity Mangosteen Grey Ink (30ml): [Referral #35899522](https://admin.shopify.com/store/endlesspens/apps/affliate-by-secomapp/admin/referrals/order-detail/35899522)
+-  @karynalovestoplan INKfinity Winter Sunrise Ink (30ml): [Referral #35899531](https://admin.shopify.com/store/endlesspens/apps/affliate-by-secomapp/admin/referrals/order-detail/35899531)
+-  @heathermarieplans INKfinity Chesapeake at Twilight Ink (30ml): [Referral #35899543](https://admin.shopify.com/store/endlesspens/apps/affliate-by-secomapp/admin/referrals/order-detail/35899543)
+-  @dr.brownie INKfinity Tempest Ink (30ml): [Referral #35899545](https://admin.shopify.com/store/endlesspens/apps/affliate-by-secomapp/admin/referrals/order-detail/35899545)
+-  @TheInksploration INKfinity Fügekaktusz (Prickly Pear) Ink (30ml): [Referral #35899554](https://admin.shopify.com/store/endlesspens/apps/affliate-by-secomapp/admin/referrals/order-detail/35899554)
+-  @InkSight1101 INKfinity Encaustum Lux Virtus Ink (30ml): [Referral #35899559](https://admin.shopify.com/store/endlesspens/apps/affliate-by-secomapp/admin/referrals/order-detail/35899559)
+-  @officialwastedpaper Puuurfectly Insane Ink (30ml): [Referral #35899563](https://admin.shopify.com/store/endlesspens/apps/affliate-by-secomapp/admin/referrals/order-detail/35899563)
+-  @whitebearpens INKfinity Moonfox Mirage Ink (30ml): [Referral #35899576](https://admin.shopify.com/store/endlesspens/apps/affliate-by-secomapp/admin/referrals/order-detail/35899576)
+-  @ynnamisfits INKfinity Verdure Ember Ink (30ml): [Referral #35899580](https://admin.shopify.com/store/endlesspens/apps/affliate-by-secomapp/admin/referrals/order-detail/35899580)
+-  @pinlinz INKfinity Moonlight & Jellyfish Ink (30ml): [Referral #35899588](https://admin.shopify.com/store/endlesspens/apps/affliate-by-secomapp/admin/referrals/order-detail/35899588)
+-  @the_inkwitch INKfinity Huron Shores Ink (50ml): [Referral #35899595](https://admin.shopify.com/store/endlesspens/apps/affliate-by-secomapp/admin/referrals/order-detail/35899595)
+-  @mattdeford INKfinity Medicine Hat Winter Teal (30ml): [Referral #35899597](https://admin.shopify.com/store/endlesspens/apps/affliate-by-secomapp/admin/referrals/order-detail/35899597)
+
+
 
 
