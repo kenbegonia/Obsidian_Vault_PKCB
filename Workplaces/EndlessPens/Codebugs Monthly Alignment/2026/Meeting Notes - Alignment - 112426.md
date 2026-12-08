@@ -1,5 +1,4 @@
 # Talking Points
-- 
 
 ### For 2027
 - HATCH website: how to treat HATCH and EndlessPens as separate entities
