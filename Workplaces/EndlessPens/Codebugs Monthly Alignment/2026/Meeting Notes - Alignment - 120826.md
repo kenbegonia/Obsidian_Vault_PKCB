@@ -1,5 +1,9 @@
 # Talking Points
-- 
+- Bring back email confirmation to big sale template to-do
+- Ynna needs help with organizing stuff + revive blog system
+- Check if universal checkout has a single payment collection
+- Keep Candy Cane until EOY
+- Last meeting for everyone on next week
 
 ---
 
@@ -34,4 +38,9 @@
 
 ---
 
+## Meet Details
+To join the video meeting, click this link: https://meet.google.com/yyn-vowq-ozo
+Otherwise, to join by phone, dial +1 865-498-6265 and enter this PIN: 913 426 506#
+To view more phone numbers, click this link: https://tel.meet/yyn-vowq-ozo?hs=5
 
+---
